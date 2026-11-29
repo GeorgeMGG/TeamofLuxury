@@ -1,11 +1,157 @@
-<section lang="ro">
-  <h2>Conduită</h2>
-  <p>Arată <span style="color: #FF715F">respect</span>
-     și ajută-ți <span style="color: #99DDFF">colegii</span>.</p>
-</section>
+<div>
+  <section lang="ro">
+    <h1 style="color: #C5A3FF">Regulamentul clanului Team of Luxury</h1>
 
-<section lang="en">
-  <h2>Conduct</h2>
-  <p>Show <span style="color: #FF715F">respect</span>
-     and help your <span style="color: #99DDFF">teammates</span>.</p>
-</section>
+    <h2 style="color: #9CEFF6">Cerințe minime de aplicare</h2>
+    <ul>
+      <li>Activitate decentă în ultimele <strong>2 luni</strong>.</li>
+      <li>Cel puțin <strong>rank 4</strong> în ultimii <strong>2 ani</strong> înainte de aplicare.</li>
+      <li>Minimum <strong>nivel 40</strong> și <strong>500 de ore</strong> jucate.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">Sistemul de votare pentru aplicațiile de pe website</h2>
+    <ul>
+      <li>2 voturi contra → <strong style="color: #FF817E">RESPINS</strong></li>
+      <li>4 voturi neutre → <strong style="color: #FF817E">RESPINS</strong></li>
+      <li>Înainte să votați, verificați și topicul <strong>Lista Neagră</strong>.</li>
+    </ul>
+
+    <p><strong style="color: #F6C287">Note</strong></p>
+    <ul>
+      <li>Voturile <strong>contra sau neutre</strong> fără motive bine întemeiate nu se iau în considerare.</li>
+      <li>Jucătorii care își șterg aplicația sau folosesc un limbaj necorespunzător primesc <strong style="color: #FF817E">interdicție de 2 luni</strong>.</li>
+      <li>Dacă aplicația este respinsă, se poate reaplica după <strong>7 zile</strong>.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">Criterii de promovare</h2>
+    <ul>
+      <li><strong>15 zile</strong> → Rank 1 → Rank 2</li>
+      <li><strong>30 zile</strong> → Rank 2 → Rank 3</li>
+      <li><strong>60 zile</strong> → Rank 3 → Rank 4</li>
+      <li><strong>90 zile</strong> → Rank 4 → Rank 5</li>
+    </ul>
+
+    <p><strong style="color: #F6C287">Note</strong></p>
+    <ul>
+      <li>Promovările la <strong>rank 6</strong> se fac în funcție de vechime și implicare.</li>
+      <li>Un <strong>clan warn</strong> expiră în <strong>30 de zile</strong>, dar poate fi prelungit dacă există probleme de comportament.</li>
+      <li>Ne rezervăm dreptul de a face excepții unde este cazul.</li>
+    </ul>
+
+    <h1 style="color: #C5A3FF">Regulamentul intern al clanului</h1>
+
+    <h2 style="color: #9CEFF6">1. Comportamentul membrilor</h2>
+    <ul>
+      <li>Permitem membrilor să se exprime liber, în limita bunului-simț și doar dacă persoana vizată acceptă acest lucru.</li>
+      <li>Este <strong style="color: #FF817E">interzis</strong> să creați o imagine negativă clanului prin comportament nepotrivit în joc, pe website sau pe forum.</li>
+      <li>Comportamentul toxic de orice fel nu este tolerat.</li>
+      <li>Posthunting-ul față de membrii clanului este strict <strong style="color: #FF817E">interzis</strong>.</li>
+      <li>Fiecare membru trebuie să respecte <strong>regulamentul serverului</strong>.</li>
+    </ul>
+    <p><strong style="color: #F6C287">Notă</strong> — Situațiile de mai sus pot fi sancționate cu <strong>clan warn</strong> sau <strong>demitere</strong>, în funcție de gravitate.</p>
+
+    <h2 style="color: #9CEFF6">2. Activitatea membrilor în clan</h2>
+    <ul>
+      <li>Inactivitatea mai mare de <strong>14 zile</strong> duce la <strong style="color: #FF817E">demiterea din clan</strong>.</li>
+      <li>Pentru a evita acest lucru, postați o cerere de inactivitate în <a href="https://discord.com/channels/712004804972511264/1395737724740440074" style="color: #9CEFF6">canalul de inactivitate de pe Discord</a>.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">3. Părăsirea clanului</h2>
+    <p>Cererile de demisie se postează în <a href="https://discord.com/channels/712004804972511264/1395759347078004866" style="color: #9CEFF6">canalul de demisii de pe Discord</a>. Jucătorii care părăsesc clanul primesc <strong style="color: #FF817E">interdicție de 2 luni</strong> dacă se aplică oricare dintre situațiile de mai jos.</p>
+    <ul>
+      <li>Nu au cel puțin <strong>2 luni vechime</strong>.</li>
+      <li>Au plecat fără cerere de demisie.</li>
+      <li>Au ieșit pentru inactivitate neanunțată.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">4. Alte reguli importante</h2>
+    <ul>
+      <li>Membrilor le este <strong style="color: #FF817E">interzis</strong> să dea fail colegilor de clan la activitățile de tip rob. <strong style="color: #F6C287">Pot exista excepții când situația nu permite altfel.</strong> Abaterea poate fi sancționată cu <strong>clan warn</strong> sau chiar <strong>demitere</strong>, în funcție de gravitate și de eventualele abateri anterioare.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">5. Foști membri</h2>
+    <p>Foștii membri pot reveni fără aplicație dacă au plecat prin cerere de demisie și au avut cel puțin <strong>rank 4</strong>.</p>
+    <ul>
+      <li>Trebuie să fi avut un comportament corespunzător.</li>
+      <li>Nu trebuie să fi trecut mai mult de <strong>6 luni</strong> de la demisie.</li>
+    </ul>
+  </section>
+
+  <section lang="en">
+    <h1 style="color: #C5A3FF">Team of Luxury Clan Rules</h1>
+
+    <h2 style="color: #9CEFF6">Minimum application requirements</h2>
+    <ul>
+      <li>A reasonable level of activity over the past <strong>2 months</strong>.</li>
+      <li>Applicants must have held at least <strong>Rank 4</strong> within the <strong>2 years</strong> before applying.</li>
+      <li>At least <strong>Level 40</strong> and <strong>500 hours</strong> played.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">Voting on website applications</h2>
+    <ul>
+      <li>2 votes against → <strong style="color: #FF817E">REJECTED</strong></li>
+      <li>4 neutral votes → <strong style="color: #FF817E">REJECTED</strong></li>
+      <li>Before voting, check the <strong>Blacklist (Lista Neagră)</strong> topic.</li>
+    </ul>
+
+    <p><strong style="color: #F6C287">Notes</strong></p>
+    <ul>
+      <li><strong>Votes against and neutral votes</strong> only count if backed by a valid reason.</li>
+      <li>Players who delete their application or use inappropriate language receive a <strong style="color: #FF817E">2-month ban</strong>.</li>
+      <li>If an application is rejected, the player may reapply after <strong>7 days</strong>.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">Promotion criteria</h2>
+    <ul>
+      <li><strong>15 days</strong> → Rank 1 → Rank 2</li>
+      <li><strong>30 days</strong> → Rank 2 → Rank 3</li>
+      <li><strong>60 days</strong> → Rank 3 → Rank 4</li>
+      <li><strong>90 days</strong> → Rank 4 → Rank 5</li>
+    </ul>
+
+    <p><strong style="color: #F6C287">Notes</strong></p>
+    <ul>
+      <li>Promotions to <strong>Rank 6</strong> are based on time in the clan and involvement.</li>
+      <li>A <strong>clan warning</strong> expires after <strong>30 days</strong>. It may be extended if there are conduct issues.</li>
+      <li>We reserve the right to make exceptions where appropriate.</li>
+    </ul>
+
+    <h1 style="color: #C5A3FF">Internal Clan Rules</h1>
+
+    <h2 style="color: #9CEFF6">1. Member conduct</h2>
+    <ul>
+      <li>Members may express themselves freely within the bounds of common decency and with the consent of the person concerned.</li>
+      <li>Inappropriate behavior that harms the clan's reputation in-game, on the website, or on the forum is <strong style="color: #FF817E">prohibited</strong>.</li>
+      <li>Toxic behavior of any kind is prohibited.</li>
+      <li>Posthunting against fellow clan members is strictly <strong style="color: #FF817E">prohibited</strong>.</li>
+      <li>All members must follow the <strong>server rules</strong>.</li>
+    </ul>
+    <p><strong style="color: #F6C287">Note</strong> — These violations may result in a <strong>clan warning</strong> or <strong>removal from the clan</strong>, depending on their severity.</p>
+
+    <h2 style="color: #9CEFF6">2. Member activity</h2>
+    <ul>
+      <li>More than <strong>14 days of inactivity</strong> will result in <strong style="color: #FF817E">removal from the clan</strong>.</li>
+      <li>To avoid removal, post an inactivity request in the <a href="https://discord.com/channels/712004804972511264/1395737724740440074" style="color: #9CEFF6">inactivity channel on Discord</a>.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">3. Leaving the clan</h2>
+    <p>Post resignation requests in the <a href="https://discord.com/channels/712004804972511264/1395759347078004866" style="color: #9CEFF6">resignations channel on Discord</a>. Players who leave the clan receive a <strong style="color: #FF817E">2-month ban</strong> if any of the following apply.</p>
+    <ul>
+      <li>They have been in the clan for less than <strong>2 months</strong>.</li>
+      <li>They left without submitting a resignation request.</li>
+      <li>They were removed for inactivity without notice.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">4. Other important rules</h2>
+    <ul>
+      <li>Members are <strong style="color: #FF817E">prohibited</strong> from causing clanmates to fail a robbery. <strong style="color: #F6C287">Exceptions may apply if the situation leaves no other option.</strong> A violation may result in a <strong>clan warning</strong> or <strong>removal from the clan</strong>, depending on its severity and any prior violations.</li>
+    </ul>
+
+    <h2 style="color: #9CEFF6">5. Former members</h2>
+    <p>Former members may return without applying if they submitted a resignation request when they left and had reached at least <strong>Rank 4</strong>.</p>
+    <ul>
+      <li>They must have behaved appropriately during their time in the clan.</li>
+      <li>No more than <strong>6 months</strong> may have passed since their resignation.</li>
+    </ul>
+  </section>
+</div>
