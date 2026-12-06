@@ -387,7 +387,7 @@ local hiddenSpeedometer, speedometerScanTicks = {}, 0
 local textdrawIndex = {}
 local settingsError = false
 local rules = {}
-local updates = { versionUrl = "" }
+local updates = { versionUrl = "https://raw.githubusercontent.com/GeorgeMGG/TeamofLuxury/main/version" }
 local animation = { menu = 0, page = 0, time = 0, hud = 0, speed = 0, vehicle = false }
 for _, shortcut in ipairs(shortcuts) do
     shortcutsByAlias[shortcut.alias] = shortcut
